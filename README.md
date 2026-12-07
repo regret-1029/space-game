@@ -1,5 +1,7 @@
 # Halcyon Reach
-
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/regret-1029/space-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/regret-1029/space-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 A complete space exploration game for the [make.fun "best space exploration game" bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200). Pilot the survey ship **SSV Kestrel** across the Halcyon Reach star system, survey all six targets — five worlds and one wreck — and dock home at Gateway Station to bring the map back.
 
 ## How to play
